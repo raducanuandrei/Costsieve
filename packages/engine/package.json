@@ -30,11 +30,11 @@
   },
   "dependencies": {
     "decimal.js": "10.6.0",
-    "papaparse": "5.7.0"
+    "papaparse": "5.7.2"
   },
   "devDependencies": {
     "@types/node": "24.19.2",
-    "@types/papaparse": "5.5.2",
+    "@types/papaparse": "5.5.3",
     "esbuild": "0.28.2",
     "typescript": "5.9.3"
   }
